@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title>قائمة مهامي</title>
+				<link rel="stylesheet" href="todo.css">
+</head>
+	<body>
+
+		<main class="app-container">
+			<header class="app-header">
+				<h1>قائمة مهامي</h1>
+				<p>كن منظماً ومنتجا</p>
+			</header>
+
+			<form id="todoForm" class="todo-form">
+				<input
+					type="text"
+					id="todoInput"
+					placeholder="ما المهمة التي تريد إنجازها ؟"
+					autocomplete="off"
+					required=""
+            >
+					<button type="submit" class="btn-add">إضافة</button>
+				</form>
+
+			<nav class="filters" aria-label="تصفية المهام">
+				<button type="button" class="filter-btn active" data-filter="all">الكل</button>
+				<button type="button" class="filter-btn" data-filter="active">النشطة</button>
+				<button type="button" class="filter-btn" data-filter="completed">المكتملة</button>
+			</nav>
+
+			<ul id="todoList" class="todo-list"></ul>
+
+			<p id="emptyMessage" class="empty-message">
+				لا توجد مهام بعد. أضف مهمة من الأعلى
+			</p>
+
+			<footer class="app-footer">
+				<span id="remainingCount">0 المهام المتبقية</span>
+				<button type="button" id="clearCompletedBtn" class="btn-clear">حذف المكتملة</button>
+			</footer>
+		</main>
+
+		<script src="todo.js"></script>
+	</body>
+</html>
